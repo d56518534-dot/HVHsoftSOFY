@@ -10,7 +10,7 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: 11
+          java-version: 17
       - run: unzip -q *.zip
       - run: cd hvhaura && chmod +x gradlew && ./gradlew build
       - uses: softprops/action-gh-release@v2
